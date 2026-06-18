@@ -1,0 +1,61 @@
+{
+  "users": [
+    {
+      "_id": "pzg5iramqhwz8yd",
+      "username": "testuser",
+      "email": "test@example.com",
+      "password": "$2a$10$6zczSlRGhuIfE0EtV8y/sekrwCAQLtOB782mvLy1HMq0VD3c2S.8O",
+      "createdAt": "2026-06-17T10:14:28.117Z"
+    },
+    {
+      "_id": "8fd1t5wmqhy4szh",
+      "username": "john_doe",
+      "email": "you@example.com",
+      "password": "$2a$10$u2c.bUGf9/kChpC3.Wz6Uueo8YHkF2hJBM9beEg8K4E9kkk51blVO",
+      "createdAt": "2026-06-17T10:46:46.973Z"
+    },
+    {
+      "_id": "9nt2xfxmqjbjloj",
+      "username": "kathya",
+      "email": "lnvkathya2006@gmail.com",
+      "password": "$2a$10$UUcQYwljqAGib.cpuhkoku2xadFR6UCCB.aTMUBfTyJeaGl6j5htK",
+      "createdAt": "2026-06-18T09:49:58.531Z"
+    },
+    {
+      "_id": "qo1nwuimqjc6oqr",
+      "username": "antigravity",
+      "email": "antigravity@test.com",
+      "password": "$2a$10$yD.ObJ/lrC9keVtmCpOt8u9/pCit3..ytefZ5tIbXMfo70nm9cozm",
+      "createdAt": "2026-06-18T10:07:55.587Z"
+    },
+    {
+      "_id": "qcgh7efmqjccqau",
+      "username": "sarayu",
+      "email": "sarayu@2006.com",
+      "password": "$2a$10$6RU2DiwVX2myvy4eXqihDut8nRpeWs5CqtBhVNMH/TM78UeG85RZm",
+      "createdAt": "2026-06-18T10:12:37.542Z"
+    }
+  ],
+  "tasks": [
+    {
+      "_id": "otz9ca6mqjanezd",
+      "title": "design app interface dashboard",
+      "description": "",
+      "status": "todo",
+      "priority": "medium",
+      "dueDate": null,
+      "user": "8fd1t5wmqhy4szh",
+      "createdAt": "2026-06-18T09:24:56.857Z"
+    },
+    {
+      "_id": "tdi0uximqjbnaul",
+      "title": "Create a role-based SaaS billing portal",
+      "description": "explain the task",
+      "status": "completed",
+      "priority": "medium",
+      "dueDate": "2026-06-25T00:00:00.000Z",
+      "user": "9nt2xfxmqjbjloj",
+      "createdAt": "2026-06-18T09:52:51.117Z"
+    }
+  ]
+}
